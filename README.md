@@ -121,7 +121,6 @@ The workflow is designed with these guardrails:
 - Use AI only for defined review tasks.
 - Use a paid/business AI API with clear data controls rather than free public AI tools for real review data.
 - Keep human review before public replies.
-- Do not commit API keys or internal data to GitHub.
 
 ## Future improvements
 
